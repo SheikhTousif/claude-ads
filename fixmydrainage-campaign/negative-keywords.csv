@@ -1,0 +1,70 @@
+Negative Keyword,Match Type,Level,List Name
+jobs,Broad,Account,Jobs & Careers
+job,Broad,Account,Jobs & Careers
+careers,Broad,Account,Jobs & Careers
+career,Broad,Account,Jobs & Careers
+hiring,Broad,Account,Jobs & Careers
+employment,Broad,Account,Jobs & Careers
+vacancy,Broad,Account,Jobs & Careers
+vacancies,Broad,Account,Jobs & Careers
+salary,Broad,Account,Jobs & Careers
+salaries,Broad,Account,Jobs & Careers
+apprentice,Broad,Account,Jobs & Careers
+apprenticeship,Broad,Account,Jobs & Careers
+trainee,Broad,Account,Jobs & Careers
+training course,Broad,Account,Jobs & Careers
+recruitment,Broad,Account,Jobs & Careers
+diy,Broad,Account,DIY & Free
+how to,Broad,Account,DIY & Free
+tutorial,Broad,Account,DIY & Free
+guide,Broad,Account,DIY & Free
+free,Broad,Account,DIY & Free
+cheap,Broad,Account,DIY & Free
+cheapest,Broad,Account,DIY & Free
+budget,Broad,Account,DIY & Free
+yourself,Broad,Account,DIY & Free
+homemade,Broad,Account,DIY & Free
+south london,Phrase,Account,Wrong Areas
+east london,Phrase,Account,Wrong Areas
+essex,Broad,Account,Wrong Areas
+kent,Broad,Account,Wrong Areas
+surrey,Broad,Account,Wrong Areas
+croydon,Broad,Account,Wrong Areas
+lewisham,Broad,Account,Wrong Areas
+greenwich,Broad,Account,Wrong Areas
+bromley,Broad,Account,Wrong Areas
+bexley,Broad,Account,Wrong Areas
+barking,Broad,Account,Wrong Areas
+dagenham,Broad,Account,Wrong Areas
+havering,Broad,Account,Wrong Areas
+redbridge,Broad,Account,Wrong Areas
+newham,Broad,Account,Wrong Areas
+tower hamlets,Phrase,Account,Wrong Areas
+hackney,Broad,Account,Wrong Areas
+walthamstow,Broad,Account,Wrong Areas
+enfield,Broad,Account,Wrong Areas
+french drain,Phrase,Account,Irrelevant Services
+agricultural,Broad,Account,Irrelevant Services
+farm,Broad,Account,Irrelevant Services
+field drain,Phrase,Account,Irrelevant Services
+land drain,Phrase,Account,Irrelevant Services
+soakaway,Broad,Account,Irrelevant Services
+septic tank,Phrase,Account,Irrelevant Services
+cess pit,Phrase,Account,Irrelevant Services
+cesspit,Broad,Account,Irrelevant Services
+swimming pool,Phrase,Account,Irrelevant Services
+pond,Broad,Account,Irrelevant Services
+dyno,Broad,Account,Competitors
+dynorod,Broad,Account,Competitors
+metro rod,Phrase,Account,Competitors
+british gas,Phrase,Account,Competitors
+homeserve,Broad,Account,Competitors
+images,Broad,Account,Research Terms
+pictures,Broad,Account,Research Terms
+videos,Broad,Account,Research Terms
+youtube,Broad,Account,Research Terms
+wiki,Broad,Account,Research Terms
+wikipedia,Broad,Account,Research Terms
+what is,Phrase,Account,Research Terms
+definition,Broad,Account,Research Terms
+meaning,Broad,Account,Research Terms

@@ -1,0 +1,7 @@
+Campaign,Campaign Type,Campaign Status,Budget,Budget Type,Bid Strategy Type,Bid Strategy Name,Networks,Start Date,End Date,Location,Location Exclusion,Ad Schedule
+Emergency Drainage Camden,Search,Enabled,30,Daily,Maximize Clicks,,Search Network; Search Partners,2024-01-01,,Camden (London);NW1;NW2;NW3;NW5;NW6;NW8;N1;N6;N7;N19;WC1;WC2;W1;EC1,,"Monday 00:00-24:00; Tuesday 00:00-24:00; Wednesday 00:00-24:00; Thursday 00:00-24:00; Friday 00:00-24:00; Saturday 00:00-24:00; Sunday 00:00-24:00"
+
+Campaign,Ad Group,Ad Group Status,Default Max CPC,Ad Group Type
+Emergency Drainage Camden,Emergency Blocked Drains,Enabled,8.00,Standard
+Emergency Drainage Camden,Drain Clearance Services,Enabled,7.50,Standard
+Emergency Drainage Camden,CCTV Drain Surveys,Enabled,6.50,Standard
